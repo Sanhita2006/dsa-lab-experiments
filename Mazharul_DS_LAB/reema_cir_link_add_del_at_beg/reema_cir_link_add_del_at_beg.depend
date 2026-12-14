@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1532366956 source:/home/mazharul/Mazharul Drive/data structure lab manual/Mazharul_DS_LAB/reema_cir_link_add_del_at_beg/main.c
+	<stdio.h>
+	<malloc.h>
+	<stdlib.h>
+

@@ -1,0 +1,35 @@
+# depslib dependency file v1.0
+1250193124 source:g:\algorithm program in code block\knn\aux_func.cpp
+	"aux_func.h"
+	<time.h>
+	<float.h>
+	<stdio.h>
+	<stdlib.h>
+	<algorithm>
+
+1250193124 g:\algorithm program in code block\knn\aux_func.h
+	<stdio.h>
+
+1250193124 source:g:\algorithm program in code block\knn\dynamic_array.cpp
+	"dynamic_array.h"
+	<math.h>
+	<float.h>
+	<string.h>
+
+1250193124 g:\algorithm program in code block\knn\dynamic_array.h
+	"aux_func.h"
+
+1250193124 source:g:\algorithm program in code block\knn\knn_algo.cpp
+	"knn_algo.h"
+	<math.h>
+	<float.h>
+	<string.h>
+	<algorithm>
+	"linear_algebra.h"
+
+1250193124 g:\algorithm program in code block\knn\knn_algo.h
+	"aux_func.h"
+	"dynamic_array.h"
+
+1250193124 g:\algorithm program in code block\knn\linear_algebra.h
+

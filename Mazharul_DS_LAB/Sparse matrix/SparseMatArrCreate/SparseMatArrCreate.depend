@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1533711760 source:/media/mi/AE5A14DF5A14A65D/data structure lab manual/Mazharul_DS_LAB/Sparse matrix/SparseMatArrCreate/main.c
+	<stdio.h>
+	<malloc.h>
+	<stdlib.h>
+

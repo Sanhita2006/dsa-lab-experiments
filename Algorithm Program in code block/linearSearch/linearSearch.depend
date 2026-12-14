@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1438074872 source:g:\algorithm program in code block\linearsearch\main.cpp
+	<windows.h>
+	<stdio.h>
+	<conio.h>
+

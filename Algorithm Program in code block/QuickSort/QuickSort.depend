@@ -1,0 +1,7 @@
+# depslib dependency file v1.0
+1438075013 source:g:\algorithm program in code block\quicksort\main.cpp
+	<windows.h>
+	<iostream>
+	<stdio.h>
+	<time.h>
+

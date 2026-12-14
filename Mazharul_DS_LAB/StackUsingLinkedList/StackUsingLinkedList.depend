@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1532890998 source:/media/mi/AE5A14DF5A14A65D/data structure lab manual/Mazharul_DS_LAB/StackUsingLinkedList/main.c
+	<stdio.h>
+	<stdlib.h>
+	<malloc.h>
+

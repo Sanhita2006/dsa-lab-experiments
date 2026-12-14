@@ -1,0 +1,14 @@
+# depslib dependency file v1.0
+1456224133 source:g:\algorithm program in code block\ddbtc\sample code.cpp
+	<opencv2/core/core.hpp>
+	<opencv2/highgui/highgui.hpp>
+	<iostream>
+	"ddbtc.h"
+
+1387327838 g:\algorithm program in code block\ddbtc\ddbtc.h
+	<opencv2/core/core.hpp>
+
+1456224230 source:g:\algorithm program in code block\ddbtc\ddbtc.cpp
+	"ddbtc.h"
+	<vector>
+

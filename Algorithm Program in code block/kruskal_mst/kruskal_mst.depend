@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1505243074 source:e:\algorithm program in code block\algorithm program in code block\jobsequencewithdeadline\kruskal_mst\main.cpp
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+

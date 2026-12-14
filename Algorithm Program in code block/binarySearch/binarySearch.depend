@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1438074617 source:g:\algorithm program in code block\binarysearch\main.cpp
+	<windows.h>
+	<stdio.h>
+	<conio.h>
+

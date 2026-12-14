@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1439969100 source:g:\algorithm program in code block\clockdemo\main.cpp
+	<stdio.h>
+	<stdlib.h>
+	<time.h>
+

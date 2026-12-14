@@ -1,0 +1,8 @@
+# depslib dependency file v1.0
+1443678614 source:g:\algorithm program in code block\bellmanford\main.cpp
+	<stdio.h>
+	<stdlib.h>
+	<conio.h>
+	<string.h>
+	<limits.h>
+
